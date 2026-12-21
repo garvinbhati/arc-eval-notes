@@ -1,6 +1,8 @@
 # When the faster ARC agent solved fewer levels
 
-I tested two reasoning packages under the same 47-minute budget. The faster package produced 8.4% more tokens per second, yet cleared only 10 levels. The other cleared 24. I kept the second package, Flash, as my reference for development.
+I tested Flash and Swift on the same ten public games with 47 minutes per package. Swift generated 8.4% more tokens per second. Flash cleared 24 levels and Swift cleared 10.
+
+One run per package in my setup can’t tell us which performs better in general. I used Flash as my reference for further tests.
 
 This repository reproduces the analysis behind two decisions from my 2026 ARC Prize runs and one follow-up experiment on public puzzles. It works offline on a CPU with Python 3.10 or newer. No pip install, weights, puzzle inputs or Kaggle account are needed.
 
